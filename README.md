@@ -54,7 +54,7 @@ respected, not re-licensed:
 - [`nesrecomp`](https://github.com/mstan/nesrecomp) - NES static recompiler -
   **PolyForm Noncommercial 1.0.0**
 - [`recomp-ui`](https://github.com/RetroPortingToolKit/recomp-ui) - shared
-  launcher - **PolyForm Noncommercial 1.0.0**
+  launcher - **MIT**
 
 Pinned commits are in `framework_pins.txt`. This project carries the same
 PolyForm Noncommercial 1.0.0 licence (see `LICENSE`): **noncommercial use only.**
