@@ -1,0 +1,21 @@
+# Gargoyle's Quest II: The Demon Darkness (USA) - FirebrandReComp NES entry
+#
+# Confirmed from the ROM bytes (2026-12-28, verify_usa_rom.py: F0E9971B OK):
+#   iNES mapper 4 = MMC3          PRG-ROM 128 KiB (8 x 16 KiB)
+#   CHR-ROM 128 KiB (16 x 8 KiB)  no battery / no SRAM (password save)
+#   header mirroring = horizontal (MMC3 controls mirroring at runtime)
+#   file 262,160 bytes = 16-byte iNES header + 256 KiB
+#   SHA-1 d8c3c56dd45fd9c6b944b079b6ae366e4b6fc4bc
+#
+# The compiler reads the cartridge header and records ROM identity itself;
+# the mapper/banking are NOT declared here. MMC3 bank-switching + the A12
+# scanline-IRQ counter (status-bar raster split) is driver bring-up work.
+#
+# [functions], [[merge_func]] and [[data_region]] entries are DISCOVERED during
+# bring-up (dispatch_misses.log, etc.) - none are valid as defaults and none
+# have been found yet. Vanilla-first: nothing added until it plays.
+
+[game]
+name = "Gargoyle's Quest II"
+output_prefix = "gq2"
+cycle_accurate = true

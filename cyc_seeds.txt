@@ -1,0 +1,3 @@
+# Cycle-coverage seed addresses for Gargoyle's Quest II (USA).
+# One entry per line; populated during bring-up from dispatch_misses.log.
+# Empty for now - vanilla static walk from the reset/NMI/IRQ vectors.

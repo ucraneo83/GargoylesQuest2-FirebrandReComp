@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Gargoyle's Quest II: The Demon Darkness",
+  "system": "NES",
+  "type": "recomp",
+  "toolchain": "nesrecomp",
+  "status": "exploring",
+  "project": "GargoylesQuest2-FirebrandReComp",
+  "original": {
+    "region": "USA",
+    "sha1": "d8c3c56dd45fd9c6b944b079b6ae366e4b6fc4bc"
+  }
+}

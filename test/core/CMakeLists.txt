@@ -1,0 +1,11 @@
+# test library: cmake -S test/core -B build-core -DCMAKE_BUILD_TYPE=Release && cmake --build build-core -j2
+cmake_minimum_required(VERSION 3.20)
+project(gq2core C CXX)
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+include(${CMAKE_CURRENT_SOURCE_DIR}/../../nesrecomp/runner/cyc/cyc.cmake)
+add_library(gq2core SHARED gq2core.c ${NESRECOMP_CYC_SOURCES} ${CMAKE_CURRENT_SOURCE_DIR}/../../nesrecomp/runner/cyc/cyc_native_none.c)
+target_compile_definitions(gq2core PRIVATE CYC_HOST_EXTRAS_STRONG=1)
+target_include_directories(gq2core PRIVATE ${NESRECOMP_CYC_INCLUDE_DIRS})
+target_link_libraries(gq2core PRIVATE ${NESRECOMP_CYC_LIBRARIES})

@@ -1,0 +1,21 @@
+Gargoyle's Quest II: The Demon Darkness - ROM identity (USA)
+================================================================
+This project ships NO ROM. The player supplies their own legally obtained
+copy; it is recompiled locally at first run. These values identify the one
+supported revision; nothing here is game data.
+
+File name (expected)  : Gargoyle's Quest II (USA).nes
+File size             : 262,160 bytes (16-byte iNES header + 256 KiB)
+SHA-1                 : d8c3c56dd45fd9c6b944b079b6ae366e4b6fc4bc
+CRC32 (no header)     : F0E9971B   (No-Intro, USA)
+CRC32 (whole file)    : 4B507521
+
+iNES header           : 4E 45 53 1A 08 10 40 08 00 00 00 00 00 00 00 01
+  Mapper              : 4  (MMC3)
+  PRG-ROM             : 8 x 16 KiB = 128 KiB
+  CHR-ROM             : 16 x 8 KiB = 128 KiB
+  Battery / SRAM      : none (password save)
+  Mirroring (header)  : horizontal (MMC3 switches mirroring at runtime)
+  Trainer / 4-screen  : none
+
+Verified by nesrecomp/tools/verify_usa_rom.py (--crc F0E9971B --mapper 4): OK.

@@ -1,0 +1,50 @@
+# Build trees
+build/
+build_ui/
+build-cycle/
+build-legacy/
+/release/
+
+# Generated recompiler output - NEVER committed (firm model)
+/generated/
+src/gen/
+
+# Player-supplied game data - NEVER committed, ever
+*.nes
+*.bin
+*.sav
+*.sabrename
+*.zip
+
+# Logs / scratch
+*.log
+dispatch_misses.log
+cycle-evidence/
+.mcp.json
+boot*.png
+
+# Emulator cores fetched at build
+nestopia-core
+
+# generated test outputs (derived game imagery + logs) - never commit
+test/recomp/
+test/mesen/
+test/diff/
+test/*.png
+test/qsmoke_*.png
+test/qrun/
+test/**/*.png
+build-interp/
+test/cov/
+test/pwmap/
+test/genq*/
+__pycache__/
+test/roam_shots/
+build-god/
+test/journey/
+build-core/
+test/journey_rc/
+build-deck/
+build-win/
+release/
+/build-check/
