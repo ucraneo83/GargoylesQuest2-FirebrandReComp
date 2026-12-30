@@ -16,6 +16,10 @@ A native-PC static recompilation of **Gargoyle's Quest II: The Demon Darkness**
 > inside the game, packaged downloads, the Android version, and a check of the
 > sound and of the later stages.
 
+## AI disclosure
+
+What this project adds was written with Claude, an AI model from Anthropic, under the maintainer's supervision.
+
 ## Firm model - you supply your own ROM
 
 This project ships **no game data, ever**. No ROM, no generated C, no assets
