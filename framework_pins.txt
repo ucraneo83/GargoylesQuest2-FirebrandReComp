@@ -4,4 +4,4 @@
 nesrecomp   https://github.com/mstan/nesrecomp.git                    992c30c236c00269000fcf604d7fc20fdee644ea
 recomp-ui   https://github.com/RetroPortingToolKit/recomp-ui.git       9814d6c9b40553306e7d27f23557a379813f375c
 
-# Licences: both PolyForm Noncommercial 1.0.0 (third-party, respected, not re-licensed).
+# Licences: nesrecomp PolyForm Noncommercial 1.0.0, recomp-ui MIT (third-party, respected, not re-licensed).
